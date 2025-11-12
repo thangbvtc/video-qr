@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Video QR — Full HD</title>
+  <title>Video QR — Bấm để phát có tiếng</title>
   <meta name="theme-color" content="#000000" />
   <style>
     html, body {
@@ -11,7 +11,6 @@
       height: 100%;
       background: #000;
     }
-    /* Toàn màn hình, không viền */
     .frame-wrap {
       position: fixed;
       inset: 0;
@@ -23,22 +22,24 @@
       border: 0;
       display: block;
     }
-    /* (tuỳ chọn) gợi ý bật tiếng trên mobile */
     .hint {
-      position: fixed; left: 12px; bottom: 12px;
-      background: rgba(0,0,0,.55); color: #fff;
+      position: fixed;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(0,0,0,.55);
+      color: #fff;
       font: 500 14px/1.3 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      padding: 8px 10px; border-radius: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
       user-select: none;
     }
   </style>
 </head>
 <body>
-  <!-- Thay VIDEO_ID nếu bạn dùng video khác.
-       Ở đây đang đặt ID: YcM-hvJ6-HY -->
+  <!-- Thay VIDEO_ID nếu bạn dùng video khác -->
   <div class="frame-wrap">
     <iframe
-      src="https://www.youtube.com/embed/YcM-hvJ6-HY?autoplay=1&mute=1&rel=0&modestbranding=1&controls=1&vq=hd1080"
+      src="https://www.youtube.com/embed/YcM-hvJ6-HY?autoplay=0&mute=0&rel=0&modestbranding=1&controls=1&vq=hd1080"
       title="YouTube video player"
       allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
       referrerpolicy="strict-origin-when-cross-origin"
@@ -46,12 +47,19 @@
     </iframe>
   </div>
 
-  <div class="hint">Video tự phát (đang tắt tiếng để tránh bị chặn). Chạm vào video để bật âm thanh.</div>
+  <div class="hint">Nhấn ▶️ để phát video (có âm thanh, chất lượng Full HD).</div>
 
   <noscript>
     <div style="color:#fff;padding:16px;font-family:Arial,Helvetica,sans-serif">
-      Trình duyệt đang tắt JavaScript. <a href="https://youtu.be/YcM-hvJ6-HY" target="_blank" rel="noopener" style="color:#4ea3ff">Mở video trên YouTube</a>.
+      Trình duyệt đang tắt JavaScript. 
+      <a href="https://youtu.be/YcM-hvJ6-HY" target="_blank" rel="noopener" style="color:#4ea3ff">
+        Mở video trên YouTube
+      </a>.
     </div>
   </noscript>
 </body>
 </html>
+
+</body>
+</html>
+
